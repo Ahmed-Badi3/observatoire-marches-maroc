@@ -1,0 +1,48 @@
+# Specs et suivi du projet
+
+Ce document complète `CLAUDE.md` (objectif, règles, 6 étapes). Il note les choix concrets et l'avancement.
+C'est le **seul** endroit où l'on coche l'avancement.
+
+## Avancement
+
+Étape en cours : **2. Extraire avec une API de LLM** (étape 1 terminée)
+
+- [x] 1.0 Exercice Python : liste de dictionnaires, fonction `roe`, boucle (`exercise_roe.py`)
+- [x] 1.1 Environnement Python et structure de dossiers
+- [x] 1.2 Choisir 3 sociétés et télécharger les rapports
+- [x] 1.3 Extraire le texte d'un PDF
+- [x] 1.4 Premier tableau pandas des chiffres clés
+- [x] 1.5 Ratios et 2 ou 3 graphiques
+- [x] 1.6 Notebook propre et fichier de données (livrable)
+
+## Choix validés (08/12/2026)
+
+### Périmètre
+- 3 sociétés : Attijariwafa bank (banque), Maroc Telecom (télécom), Label'Vie (distribution).
+- LLM et hébergement : Hugging Face (abonnement PRO, 2 $ de crédits d'inférence par mois).
+- Exercices 2023, 2024 et 2025.
+- Comptes **consolidés** (pas les comptes sociaux).
+
+### Format des données
+Une ligne par chiffre, avec sa source.
+
+| Colonne | Exemple (fictif) |
+|---|---|
+| `company` | `CompanyA` |
+| `year` | `2025` |
+| `metric` | `net_income` |
+| `value` | `1234.0` |
+| `unit` | `MMAD` |
+| `source_file` | `companyA_2025.pdf` |
+| `page` | `42` |
+
+`page` = numéro de page du fichier PDF (celui du lecteur PDF), pas le numéro imprimé sur la page.
+
+### Points financiers
+- **Banque** : pas de chiffre d'affaires, on utilise le produit net bancaire (PNB). Sa marge nette ne se compare pas directement à celle d'un télécom ou d'un distributeur.
+- **Endettement** : pour une banque, les dépôts de la clientèle ne sont pas de la dette financière comme ailleurs. Prévoir un traitement à part.
+- **Résultat net** : part du groupe, partout.
+- **Dette** (brute, trésorerie non déduite) : Maroc Telecom = emprunts et autres passifs financiers (long et court terme) ; Label'Vie = dettes de financement + crédits de trésorerie ; non calculée pour la banque.
+- **Label'Vie** : chiffres pris dans le bilan et le compte de résultat consolidés (présentation marocaine), pas dans les tableaux de commentaire.
+- **ROE** : résultat net part du groupe / capitaux propres part du groupe moyens (ouverture et clôture). Le ROE 2023 demande le bilan 2022.
+- **Retraitements** : si un rapport corrige un chiffre de l'année précédente, noter quelle version on garde.

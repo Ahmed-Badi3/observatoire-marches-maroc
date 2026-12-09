@@ -1,0 +1,55 @@
+company,year,metric,value,unit,source_file,page,label,printed_value,found_on_page,next_report
+attijariwafa,2022,equity_capital,14646.116,MMAD,attijariwafa_2023.pdf,96,Capital et réserves liées,14 646 116,True,not applicable
+attijariwafa,2022,equity_reserves,33637.604,MMAD,attijariwafa_2023.pdf,96,"Réserves consolidées, part du groupe",33 637 604,True,not applicable
+attijariwafa,2022,equity_oci,381.9,MMAD,attijariwafa_2023.pdf,96,"Gains et pertes en capitaux propres, part du groupe",381 900,True,not applicable
+attijariwafa,2022,net_income_in_equity,6102.598,MMAD,attijariwafa_2023.pdf,96,"Résultat net de l'exercice, part du groupe",6 102 598,True,not applicable
+attijariwafa,2023,revenue,29942.723,MMAD,attijariwafa_2023.pdf,97,Produit net bancaire,29 942 723,True,same
+attijariwafa,2023,net_income,7507.605,MMAD,attijariwafa_2023.pdf,97,Résultat net part du groupe,7 507 605,True,same
+attijariwafa,2023,equity_capital,14646.116,MMAD,attijariwafa_2023.pdf,96,Capital et réserves liées,14 646 116,True,same
+attijariwafa,2023,equity_reserves,35291.074,MMAD,attijariwafa_2023.pdf,96,"Réserves consolidées, part du groupe",35 291 074,True,same
+attijariwafa,2023,equity_oci,392.033,MMAD,attijariwafa_2023.pdf,96,"Gains et pertes en capitaux propres, part du groupe",392 033,True,same
+attijariwafa,2023,net_income_in_equity,7507.605,MMAD,attijariwafa_2023.pdf,96,"Résultat net de l'exercice, part du groupe",7 507 605,True,same
+attijariwafa,2024,revenue,34507.117,MMAD,attijariwafa_2024.pdf,96,Produit net bancaire,34 507 117,True,same
+attijariwafa,2024,net_income,9504.486,MMAD,attijariwafa_2024.pdf,96,Résultat net part du groupe,9 504 486,True,same
+attijariwafa,2024,equity_capital,14646.116,MMAD,attijariwafa_2024.pdf,95,Capital et réserves liées,14 646 116,True,same
+attijariwafa,2024,equity_reserves,37791.27,MMAD,attijariwafa_2024.pdf,95,"Réserves consolidées, part du groupe",37 791 270,True,same
+attijariwafa,2024,equity_oci,514.26,MMAD,attijariwafa_2024.pdf,95,"Gains et pertes en capitaux propres, part du groupe",514 260,True,same
+attijariwafa,2024,net_income_in_equity,9504.486,MMAD,attijariwafa_2024.pdf,95,"Résultat net de l'exercice, part du groupe",9 504 486,True,same
+attijariwafa,2025,revenue,34921.384,MMAD,attijariwafa_2025.pdf,96,Produit net bancaire,34 921 384,True,not applicable
+attijariwafa,2025,net_income,10644.852,MMAD,attijariwafa_2025.pdf,96,Résultat net part du groupe,10 644 852,True,not applicable
+attijariwafa,2025,equity_capital,14655.001,MMAD,attijariwafa_2025.pdf,95,Capital et réserves liées,14 655 001,True,not applicable
+attijariwafa,2025,equity_reserves,43422.96,MMAD,attijariwafa_2025.pdf,95,"Réserves consolidées, part du groupe",43 422 960,True,not applicable
+attijariwafa,2025,equity_oci,708.456,MMAD,attijariwafa_2025.pdf,95,"Gains et pertes en capitaux propres, part du groupe",708 456,True,not applicable
+attijariwafa,2025,net_income_in_equity,10644.852,MMAD,attijariwafa_2025.pdf,95,"Résultat net de l'exercice, part du groupe",10 644 852,True,not applicable
+maroc_telecom,2022,equity,13895.0,MMAD,maroc_telecom_2023.pdf,160,"Capitaux propres, part du groupe",13 895,True,not applicable
+maroc_telecom,2023,revenue,36786.0,MMAD,maroc_telecom_2023.pdf,161,Chiffre d'affaires,36 786,True,same
+maroc_telecom,2023,net_income,5283.0,MMAD,maroc_telecom_2023.pdf,161,Résultat net part du groupe,5 283,True,same
+maroc_telecom,2023,equity,17126.0,MMAD,maroc_telecom_2023.pdf,160,"Capitaux propres, part du groupe",17 126,True,same
+maroc_telecom,2023,debt_long_term,4180.0,MMAD,maroc_telecom_2023.pdf,160,Emprunts et autres passifs financiers à long terme,4 180,True,same
+maroc_telecom,2023,debt_short_term,13228.0,MMAD,maroc_telecom_2023.pdf,160,Emprunts et autres passifs financiers à court terme,13 228,True,same
+maroc_telecom,2024,revenue,36699.0,MMAD,maroc_telecom_2024.pdf,25,Chiffre d'affaires,36 699,True,same
+maroc_telecom,2024,net_income,1801.0,MMAD,maroc_telecom_2024.pdf,25,Résultat net part du groupe,1 801,True,same
+maroc_telecom,2024,equity,14908.0,MMAD,maroc_telecom_2024.pdf,24,"Capitaux propres, part du groupe",14 908,True,same
+maroc_telecom,2024,debt_long_term,5630.0,MMAD,maroc_telecom_2024.pdf,24,Emprunts et autres passifs financiers à long terme,5 630,True,same
+maroc_telecom,2024,debt_short_term,18812.0,MMAD,maroc_telecom_2024.pdf,24,Emprunts et autres passifs financiers à court terme,18 812,True,same
+maroc_telecom,2025,revenue,36681.0,MMAD,maroc_telecom_2025.pdf,24,Chiffre d'affaires,36 681,True,not applicable
+maroc_telecom,2025,net_income,6968.0,MMAD,maroc_telecom_2025.pdf,24,Résultat net part du groupe,6 968,True,not applicable
+maroc_telecom,2025,equity,20478.0,MMAD,maroc_telecom_2025.pdf,23,"Capitaux propres, part du groupe",20 478,True,not applicable
+maroc_telecom,2025,debt_long_term,10449.0,MMAD,maroc_telecom_2025.pdf,23,Emprunts et autres passifs financiers à long terme,10 449,True,not applicable
+maroc_telecom,2025,debt_short_term,9154.0,MMAD,maroc_telecom_2025.pdf,23,Emprunts et autres passifs financiers à court terme,9 154,True,not applicable
+labelvie,2022,equity,2884.183,MMAD,labelvie_2023.pdf,36,"Total des capitaux propres (A), hors intérêts minoritaires","2.884.182.933,91",True,not applicable
+labelvie,2023,revenue,15799.874,MMAD,labelvie_2023.pdf,36,Chiffre d'affaires,"15.799.874.000,68",True,same
+labelvie,2023,net_income,507.675,MMAD,labelvie_2023.pdf,36,Résultat net part du groupe,"507.674.596,00",True,same
+labelvie,2023,equity,3147.874,MMAD,labelvie_2023.pdf,36,"Total des capitaux propres (A), hors intérêts minoritaires","3.147.874.373,95",True,same
+labelvie,2023,debt_long_term,4853.356,MMAD,labelvie_2023.pdf,36,Dettes de financement,"4.853.355.926,55",True,same
+labelvie,2023,debt_short_term,240.0,MMAD,labelvie_2023.pdf,36,Crédits de trésorerie,"240.000.000,00",True,same
+labelvie,2024,revenue,16417.977,MMAD,labelvie_2024.pdf,43,Chiffre d'affaires,"16.417.976.508,23",True,same
+labelvie,2024,net_income,541.805,MMAD,labelvie_2024.pdf,43,Résultat net part du groupe,"541.805.227,22",True,same
+labelvie,2024,equity,3409.747,MMAD,labelvie_2024.pdf,43,"Total des capitaux propres (A), hors intérêts minoritaires","3.409.746.949,01",True,same
+labelvie,2024,debt_long_term,5723.612,MMAD,labelvie_2024.pdf,43,Dettes de financement,"5.723.611.615,42",True,same
+labelvie,2024,debt_short_term,500.0,MMAD,labelvie_2024.pdf,43,Crédits de trésorerie,"500.000.000,00",True,same
+labelvie,2025,revenue,18534.398,MMAD,labelvie_2025.pdf,54,Chiffre d'affaires,"18.534.397.910,76",True,not applicable
+labelvie,2025,net_income,578.791,MMAD,labelvie_2025.pdf,54,Résultat net part du groupe,"578.790.600,36",True,not applicable
+labelvie,2025,equity,3670.154,MMAD,labelvie_2025.pdf,54,"Total des capitaux propres (A), hors intérêts minoritaires","3.670.153.999,90",True,not applicable
+labelvie,2025,debt_long_term,6391.365,MMAD,labelvie_2025.pdf,54,Dettes de financement,"6.391.365.262,29",True,not applicable
+labelvie,2025,debt_short_term,650.0,MMAD,labelvie_2025.pdf,54,Crédits de trésorerie,"650.000.000,00",True,not applicable

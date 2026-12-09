@@ -1,0 +1,17 @@
+# Profil personnel : ne pas publier
+CLAUDE.local.md
+
+# Clés d'API
+.env
+
+# Environnement Python du module
+.venv/
+
+# PDF téléchargés
+data/raw/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Texte complet extrait des rapports : régénérable avec src/extract_text.py
+data/processed/pages.csv
