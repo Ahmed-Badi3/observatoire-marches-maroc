@@ -80,6 +80,27 @@ class Assistant:
         self.embed_client = embed.make_client()
         self.chat_client = InferenceClient(api_key=os.environ["HF_TOKEN"])
 
+    def search(self, question, company=None, year=None, n=TOTAL_CHUNKS, vector=None):
+        """The n best chunk ids inside one company and/or year (meaning + words, merged)."""
+        if vector is None:
+            vector = embed.embed_one(self.embed_client, question, "query").tolist()
+        conditions = []
+        if company:
+            conditions.append({"company": company})
+        if year:
+            conditions.append({"year": year})
+        where = {"$and": conditions} if len(conditions) > 1 else (conditions[0] if conditions else None)
+        semantic = self.collection.query(query_embeddings=[vector], n_results=DEPTH,
+                                         where=where)["ids"][0]
+        mask = np.ones(len(self.chunks), dtype=bool)
+        if company:
+            mask &= (self.chunks.company == company).to_numpy()
+        if year:
+            mask &= (self.chunks.year == year).to_numpy()
+        keyword_scores = np.where(mask, self.bm25.scores(question), -1)
+        keyword = [self.ids[j] for j in np.argsort(-keyword_scores)[:DEPTH]]
+        return fuse(semantic, keyword)[:n]
+
     def retrieve(self, question):
         """Best chunks, searched inside each (company, year) named in the question."""
         companies, years = detect(question)
@@ -87,25 +108,9 @@ class Assistant:
                  [(c, None) for c in companies] if companies else [(None, None)]
         per_scope = max(2, TOTAL_CHUNKS // len(scopes))
         vector = embed.embed_one(self.embed_client, question, "query").tolist()
-
         chosen = []
         for company, year in scopes:
-            conditions = []
-            if company:
-                conditions.append({"company": company})
-            if year:
-                conditions.append({"year": year})
-            where = {"$and": conditions} if len(conditions) > 1 else (conditions[0] if conditions else None)
-            semantic = self.collection.query(query_embeddings=[vector], n_results=DEPTH,
-                                             where=where)["ids"][0]
-            mask = np.ones(len(self.chunks), dtype=bool)
-            if company:
-                mask &= (self.chunks.company == company).to_numpy()
-            if year:
-                mask &= (self.chunks.year == year).to_numpy()
-            keyword_scores = np.where(mask, self.bm25.scores(question), -1)
-            keyword = [self.ids[j] for j in np.argsort(-keyword_scores)[:DEPTH]]
-            chosen += fuse(semantic, keyword)[:per_scope]
+            chosen += self.search(question, company, year, per_scope, vector)
         return chosen[:TOTAL_CHUNKS + 2], (companies, years)
 
     def answer(self, question):

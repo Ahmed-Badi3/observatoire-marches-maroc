@@ -5,7 +5,7 @@ C'est le **seul** endroit où l'on coche l'avancement.
 
 ## Avancement
 
-Étape en cours : **4. Agents** (étapes 1 à 3 terminées)
+Étape en cours : **5. Évaluation** (étapes 1 à 4 terminées)
 
 - [x] 1.0 Exercice Python : liste de dictionnaires, fonction `roe`, boucle (`exercise_roe.py`)
 - [x] 1.1 Environnement Python et structure de dossiers
@@ -29,6 +29,13 @@ C'est le **seul** endroit où l'on coche l'avancement.
 - [x] 3.3 Index Chroma (`src/build_index.py`)
 - [x] 3.4 Mesurer et améliorer la recherche (`src/eval_retrieval.py`)
 - [x] 3.5 Faire répondre le modèle avec document et page
+
+Étape 4 :
+
+- [x] 4.1 Outils de calcul de ratios et de comparaison, sans IA (`src/tools.py`)
+- [x] 4.2 Outil de recherche dans les rapports (la recherche de l'étape 3, appelable par le modèle)
+- [x] 4.3 Le modèle choisit ses outils (`src/agent.py`)
+- [x] 4.4 Test sur la question cible, avec les outils utilisés affichés
 
 ## Choix validés (08/12/2026)
 
