@@ -5,7 +5,7 @@ C'est le **seul** endroit où l'on coche l'avancement.
 
 ## Avancement
 
-Étape en cours : **3. RAG** (étapes 1 et 2 terminées)
+Étape en cours : **4. Agents** (étapes 1 à 3 terminées)
 
 - [x] 1.0 Exercice Python : liste de dictionnaires, fonction `roe`, boucle (`exercise_roe.py`)
 - [x] 1.1 Environnement Python et structure de dossiers
@@ -27,8 +27,8 @@ C'est le **seul** endroit où l'on coche l'avancement.
 - [x] 3.1 Découper les pages en morceaux (`src/chunk.py`)
 - [x] 3.2 Transformer les morceaux en vecteurs (`src/embed.py`, `src/embed_all.py`)
 - [x] 3.3 Index Chroma (`src/build_index.py`)
-- [ ] 3.4 Mesurer et améliorer la recherche (`src/eval_retrieval.py`)
-- [ ] 3.5 Faire répondre le modèle avec document et page
+- [x] 3.4 Mesurer et améliorer la recherche (`src/eval_retrieval.py`)
+- [x] 3.5 Faire répondre le modèle avec document et page
 
 ## Choix validés (08/12/2026)
 

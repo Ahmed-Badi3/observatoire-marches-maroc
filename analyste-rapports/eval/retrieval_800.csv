@@ -1,0 +1,109 @@
+question,company,year,metric,method,filter,rank_page,rank_answer
+Quel est le produit net bancaire de Attijariwafa bank en 2023 ?,attijariwafa,2023,revenue,semantic,False,23.0,23.0
+Quel est le produit net bancaire de Attijariwafa bank en 2023 ?,attijariwafa,2023,revenue,keyword,False,,
+Quel est le produit net bancaire de Attijariwafa bank en 2023 ?,attijariwafa,2023,revenue,hybrid,False,54.0,54.0
+Quel est le produit net bancaire de Attijariwafa bank en 2023 ?,attijariwafa,2023,revenue,semantic,True,17.0,17.0
+Quel est le produit net bancaire de Attijariwafa bank en 2023 ?,attijariwafa,2023,revenue,keyword,True,64.0,43.0
+Quel est le produit net bancaire de Attijariwafa bank en 2023 ?,attijariwafa,2023,revenue,hybrid,True,19.0,19.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2023 ?,attijariwafa,2023,net_income,semantic,False,7.0,5.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2023 ?,attijariwafa,2023,net_income,keyword,False,41.0,41.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2023 ?,attijariwafa,2023,net_income,hybrid,False,6.0,6.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2023 ?,attijariwafa,2023,net_income,semantic,True,5.0,4.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2023 ?,attijariwafa,2023,net_income,keyword,True,11.0,11.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2023 ?,attijariwafa,2023,net_income,hybrid,True,3.0,3.0
+Quel est le produit net bancaire de Attijariwafa bank en 2024 ?,attijariwafa,2024,revenue,semantic,False,10.0,10.0
+Quel est le produit net bancaire de Attijariwafa bank en 2024 ?,attijariwafa,2024,revenue,keyword,False,,
+Quel est le produit net bancaire de Attijariwafa bank en 2024 ?,attijariwafa,2024,revenue,hybrid,False,28.0,28.0
+Quel est le produit net bancaire de Attijariwafa bank en 2024 ?,attijariwafa,2024,revenue,semantic,True,9.0,9.0
+Quel est le produit net bancaire de Attijariwafa bank en 2024 ?,attijariwafa,2024,revenue,keyword,True,89.0,89.0
+Quel est le produit net bancaire de Attijariwafa bank en 2024 ?,attijariwafa,2024,revenue,hybrid,True,14.0,14.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2024 ?,attijariwafa,2024,net_income,semantic,False,2.0,2.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2024 ?,attijariwafa,2024,net_income,keyword,False,34.0,34.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2024 ?,attijariwafa,2024,net_income,hybrid,False,4.0,4.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2024 ?,attijariwafa,2024,net_income,semantic,True,2.0,2.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2024 ?,attijariwafa,2024,net_income,keyword,True,12.0,12.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2024 ?,attijariwafa,2024,net_income,hybrid,True,4.0,4.0
+Quel est le produit net bancaire de Attijariwafa bank en 2025 ?,attijariwafa,2025,revenue,semantic,False,15.0,15.0
+Quel est le produit net bancaire de Attijariwafa bank en 2025 ?,attijariwafa,2025,revenue,keyword,False,,
+Quel est le produit net bancaire de Attijariwafa bank en 2025 ?,attijariwafa,2025,revenue,hybrid,False,39.0,39.0
+Quel est le produit net bancaire de Attijariwafa bank en 2025 ?,attijariwafa,2025,revenue,semantic,True,14.0,14.0
+Quel est le produit net bancaire de Attijariwafa bank en 2025 ?,attijariwafa,2025,revenue,keyword,True,75.0,75.0
+Quel est le produit net bancaire de Attijariwafa bank en 2025 ?,attijariwafa,2025,revenue,hybrid,True,17.0,17.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2025 ?,attijariwafa,2025,net_income,semantic,False,7.0,1.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2025 ?,attijariwafa,2025,net_income,keyword,False,31.0,31.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2025 ?,attijariwafa,2025,net_income,hybrid,False,3.0,3.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2025 ?,attijariwafa,2025,net_income,semantic,True,7.0,1.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2025 ?,attijariwafa,2025,net_income,keyword,True,9.0,9.0
+Quel est le résultat net part du groupe de Attijariwafa bank en 2025 ?,attijariwafa,2025,net_income,hybrid,True,2.0,2.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,maroc_telecom,2023,revenue,semantic,False,24.0,1.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,maroc_telecom,2023,revenue,keyword,False,,11.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,maroc_telecom,2023,revenue,hybrid,False,49.0,2.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,maroc_telecom,2023,revenue,semantic,True,11.0,1.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,maroc_telecom,2023,revenue,keyword,True,75.0,7.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,maroc_telecom,2023,revenue,hybrid,True,9.0,1.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2023 ?,maroc_telecom,2023,net_income,semantic,False,15.0,11.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2023 ?,maroc_telecom,2023,net_income,keyword,False,1.0,1.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2023 ?,maroc_telecom,2023,net_income,hybrid,False,4.0,4.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2023 ?,maroc_telecom,2023,net_income,semantic,True,7.0,5.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2023 ?,maroc_telecom,2023,net_income,keyword,True,1.0,1.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2023 ?,maroc_telecom,2023,net_income,hybrid,True,2.0,2.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2024 ?,maroc_telecom,2024,revenue,semantic,False,32.0,5.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2024 ?,maroc_telecom,2024,revenue,keyword,False,,23.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2024 ?,maroc_telecom,2024,revenue,hybrid,False,61.0,6.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2024 ?,maroc_telecom,2024,revenue,semantic,True,20.0,3.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2024 ?,maroc_telecom,2024,revenue,keyword,True,100.0,8.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2024 ?,maroc_telecom,2024,revenue,hybrid,True,39.0,4.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2024 ?,maroc_telecom,2024,net_income,semantic,False,18.0,23.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2024 ?,maroc_telecom,2024,net_income,keyword,False,6.0,6.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2024 ?,maroc_telecom,2024,net_income,hybrid,False,7.0,7.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2024 ?,maroc_telecom,2024,net_income,semantic,True,10.0,13.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2024 ?,maroc_telecom,2024,net_income,keyword,True,2.0,2.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2024 ?,maroc_telecom,2024,net_income,hybrid,True,7.0,7.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2025 ?,maroc_telecom,2025,revenue,semantic,False,40.0,19.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2025 ?,maroc_telecom,2025,revenue,keyword,False,,21.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2025 ?,maroc_telecom,2025,revenue,hybrid,False,72.0,8.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2025 ?,maroc_telecom,2025,revenue,semantic,True,36.0,17.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2025 ?,maroc_telecom,2025,revenue,keyword,True,,6.0
+Quel est le chiffre d'affaires de Maroc Telecom en 2025 ?,maroc_telecom,2025,revenue,hybrid,True,72.0,7.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2025 ?,maroc_telecom,2025,net_income,semantic,False,14.0,14.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2025 ?,maroc_telecom,2025,net_income,keyword,False,20.0,20.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2025 ?,maroc_telecom,2025,net_income,hybrid,False,3.0,3.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2025 ?,maroc_telecom,2025,net_income,semantic,True,13.0,13.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2025 ?,maroc_telecom,2025,net_income,keyword,True,6.0,6.0
+Quel est le résultat net part du groupe de Maroc Telecom en 2025 ?,maroc_telecom,2025,net_income,hybrid,True,3.0,3.0
+Quel est le chiffre d'affaires de Label'Vie en 2023 ?,labelvie,2023,revenue,semantic,False,9.0,15.0
+Quel est le chiffre d'affaires de Label'Vie en 2023 ?,labelvie,2023,revenue,keyword,False,,
+Quel est le chiffre d'affaires de Label'Vie en 2023 ?,labelvie,2023,revenue,hybrid,False,19.0,30.0
+Quel est le chiffre d'affaires de Label'Vie en 2023 ?,labelvie,2023,revenue,semantic,True,9.0,15.0
+Quel est le chiffre d'affaires de Label'Vie en 2023 ?,labelvie,2023,revenue,keyword,True,17.0,17.0
+Quel est le chiffre d'affaires de Label'Vie en 2023 ?,labelvie,2023,revenue,hybrid,True,9.0,9.0
+Quel est le résultat net part du groupe de Label'Vie en 2023 ?,labelvie,2023,net_income,semantic,False,8.0,8.0
+Quel est le résultat net part du groupe de Label'Vie en 2023 ?,labelvie,2023,net_income,keyword,False,,
+Quel est le résultat net part du groupe de Label'Vie en 2023 ?,labelvie,2023,net_income,hybrid,False,23.0,23.0
+Quel est le résultat net part du groupe de Label'Vie en 2023 ?,labelvie,2023,net_income,semantic,True,8.0,8.0
+Quel est le résultat net part du groupe de Label'Vie en 2023 ?,labelvie,2023,net_income,keyword,True,16.0,16.0
+Quel est le résultat net part du groupe de Label'Vie en 2023 ?,labelvie,2023,net_income,hybrid,True,5.0,5.0
+Quel est le chiffre d'affaires de Label'Vie en 2024 ?,labelvie,2024,revenue,semantic,False,4.0,26.0
+Quel est le chiffre d'affaires de Label'Vie en 2024 ?,labelvie,2024,revenue,keyword,False,,
+Quel est le chiffre d'affaires de Label'Vie en 2024 ?,labelvie,2024,revenue,hybrid,False,9.0,52.0
+Quel est le chiffre d'affaires de Label'Vie en 2024 ?,labelvie,2024,revenue,semantic,True,4.0,25.0
+Quel est le chiffre d'affaires de Label'Vie en 2024 ?,labelvie,2024,revenue,keyword,True,11.0,11.0
+Quel est le chiffre d'affaires de Label'Vie en 2024 ?,labelvie,2024,revenue,hybrid,True,7.0,7.0
+Quel est le résultat net part du groupe de Label'Vie en 2024 ?,labelvie,2024,net_income,semantic,False,13.0,23.0
+Quel est le résultat net part du groupe de Label'Vie en 2024 ?,labelvie,2024,net_income,keyword,False,,
+Quel est le résultat net part du groupe de Label'Vie en 2024 ?,labelvie,2024,net_income,hybrid,False,33.0,52.0
+Quel est le résultat net part du groupe de Label'Vie en 2024 ?,labelvie,2024,net_income,semantic,True,11.0,21.0
+Quel est le résultat net part du groupe de Label'Vie en 2024 ?,labelvie,2024,net_income,keyword,True,11.0,11.0
+Quel est le résultat net part du groupe de Label'Vie en 2024 ?,labelvie,2024,net_income,hybrid,True,7.0,7.0
+Quel est le chiffre d'affaires de Label'Vie en 2025 ?,labelvie,2025,revenue,semantic,False,7.0,13.0
+Quel est le chiffre d'affaires de Label'Vie en 2025 ?,labelvie,2025,revenue,keyword,False,,
+Quel est le chiffre d'affaires de Label'Vie en 2025 ?,labelvie,2025,revenue,hybrid,False,15.0,27.0
+Quel est le chiffre d'affaires de Label'Vie en 2025 ?,labelvie,2025,revenue,semantic,True,7.0,13.0
+Quel est le chiffre d'affaires de Label'Vie en 2025 ?,labelvie,2025,revenue,keyword,True,20.0,20.0
+Quel est le chiffre d'affaires de Label'Vie en 2025 ?,labelvie,2025,revenue,hybrid,True,5.0,5.0
+Quel est le résultat net part du groupe de Label'Vie en 2025 ?,labelvie,2025,net_income,semantic,False,13.0,17.0
+Quel est le résultat net part du groupe de Label'Vie en 2025 ?,labelvie,2025,net_income,keyword,False,78.0,78.0
+Quel est le résultat net part du groupe de Label'Vie en 2025 ?,labelvie,2025,net_income,hybrid,False,8.0,8.0
+Quel est le résultat net part du groupe de Label'Vie en 2025 ?,labelvie,2025,net_income,semantic,True,13.0,17.0
+Quel est le résultat net part du groupe de Label'Vie en 2025 ?,labelvie,2025,net_income,keyword,True,12.0,12.0
+Quel est le résultat net part du groupe de Label'Vie en 2025 ?,labelvie,2025,net_income,hybrid,True,12.0,12.0
