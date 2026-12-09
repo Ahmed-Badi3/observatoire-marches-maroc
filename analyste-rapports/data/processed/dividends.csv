@@ -1,0 +1,10 @@
+company,year,dividend_per_share_mad,source_file,page,printed_text,note
+attijariwafa,2023,16.5,attijariwafa_2023.pdf,21,"dividende par action à 16,50 dirhams",
+attijariwafa,2024,19.0,attijariwafa_2024.pdf,22,dividende par action à 19 dirhams,
+attijariwafa,2025,22.0,attijariwafa_2025.pdf,23,dividende par action à 22 dirhams,
+maroc_telecom,2023,4.2,maroc_telecom_2023.pdf,148,"distribution d'un dividende de 4,20 dirhams par action",
+maroc_telecom,2024,1.43,maroc_telecom_2024.pdf,10,"distribution d'un dividende de 1,43 dirham par action",
+maroc_telecom,2025,4.0,maroc_telecom_2025.pdf,10,"distribution d'un dividende de 4,00 dirhams par action",
+labelvie,2023,,labelvie_2023.pdf,4,dividende de 280 MDH,"Montant total seulement, dividende par action non imprimé : réponse attendue = null"
+labelvie,2024,,labelvie_2024.pdf,45,"Dividendes distribués -280.000.000,00",Dividende voté pour 2024 et par action non imprimés dans ce rapport : réponse attendue = null
+labelvie,2025,120.0,labelvie_2025.pdf,17,"Dividende par action : 120 DH (+8,5%)",

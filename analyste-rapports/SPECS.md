@@ -5,7 +5,7 @@ C'est le **seul** endroit où l'on coche l'avancement.
 
 ## Avancement
 
-Étape en cours : **2. Extraire avec une API de LLM** (étape 1 terminée)
+Étape en cours : **3. RAG** (étapes 1 et 2 terminées)
 
 - [x] 1.0 Exercice Python : liste de dictionnaires, fonction `roe`, boucle (`exercise_roe.py`)
 - [x] 1.1 Environnement Python et structure de dossiers
@@ -14,6 +14,13 @@ C'est le **seul** endroit où l'on coche l'avancement.
 - [x] 1.4 Premier tableau pandas des chiffres clés
 - [x] 1.5 Ratios et 2 ou 3 graphiques
 - [x] 1.6 Notebook propre et fichier de données (livrable)
+
+Étape 2 :
+
+- [x] 2.1 Chiffre d'affaires et résultat net par le modèle (`src/extract.py`)
+- [x] 2.2 Dividende par action (`src/extract_dividend.py`, corrigé `data/processed/dividends.csv`)
+- [x] 2.3 Trois risques avec phrase de preuve (`src/extract_risks.py`)
+- [x] 2.4 Tableau de comparaison (livrable, `eval/results.md`, généré par `src/summary_step2.py`)
 
 ## Choix validés (08/12/2026)
 
