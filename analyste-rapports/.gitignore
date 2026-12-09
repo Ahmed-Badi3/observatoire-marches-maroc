@@ -15,3 +15,10 @@ data/raw/
 
 # Texte complet extrait des rapports : régénérable avec src/extract_text.py
 data/processed/pages.csv
+data/processed/chunks.csv
+data/processed/embeddings.npy
+data/processed/embeddings_partial.npy
+data/processed/chroma/
+data/processed/chunks_*.csv
+data/processed/embeddings_*.npy
+data/processed/chroma_*/

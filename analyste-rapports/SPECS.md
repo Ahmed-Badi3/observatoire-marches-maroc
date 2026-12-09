@@ -22,6 +22,14 @@ C'est le **seul** endroit où l'on coche l'avancement.
 - [x] 2.3 Trois risques avec phrase de preuve (`src/extract_risks.py`)
 - [x] 2.4 Tableau de comparaison (livrable, `eval/results.md`, généré par `src/summary_step2.py`)
 
+Étape 3 :
+
+- [x] 3.1 Découper les pages en morceaux (`src/chunk.py`)
+- [x] 3.2 Transformer les morceaux en vecteurs (`src/embed.py`, `src/embed_all.py`)
+- [x] 3.3 Index Chroma (`src/build_index.py`)
+- [ ] 3.4 Mesurer et améliorer la recherche (`src/eval_retrieval.py`)
+- [ ] 3.5 Faire répondre le modèle avec document et page
+
 ## Choix validés (08/12/2026)
 
 ### Périmètre
