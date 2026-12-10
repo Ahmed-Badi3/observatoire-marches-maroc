@@ -5,7 +5,7 @@ C'est le **seul** endroit où l'on coche l'avancement.
 
 ## Avancement
 
-Étape en cours : **5. Évaluation** (étapes 1 à 4 terminées)
+Étape en cours : **6. Déploiement** (étapes 1 à 5 terminées)
 
 - [x] 1.0 Exercice Python : liste de dictionnaires, fonction `roe`, boucle (`exercise_roe.py`)
 - [x] 1.1 Environnement Python et structure de dossiers
@@ -41,7 +41,7 @@ C'est le **seul** endroit où l'on coche l'avancement.
 
 - [x] 5.1 Jeu de référence de 22 questions avec réponses vérifiées (`eval/questions.csv`)
 - [x] 5.2 Script qui pose chaque question 3 fois à l'agent et note les résultats
-- [ ] 5.3 Tableau de résultats et comparaison de 2 versions (`eval/results.md`)
+- [x] 5.3 Tableau de résultats et comparaison de 2 versions (`eval/results_step5.md`)
 
 ## Choix validés (08/12/2026)
 
