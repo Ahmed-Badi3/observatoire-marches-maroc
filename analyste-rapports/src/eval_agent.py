@@ -35,20 +35,7 @@ RUNS_FILE = EVAL_DIR / "step5_runs.csv"
 FIELDS = ["version", "id", "run", "category", "tools", "answer_ok", "source_ok", "tool_ok",
           "unsupported", "answer"]
 
-V2_EXTRA = """
-
-Additional strict rules:
-- Never compute, divide, convert or deduce a figure yourself, not even a dividend per share from
-  a total amount. Only report numbers that a tool returned or that a passage states directly.
-- For a figure found in a passage (dividend, amount): it must be stated for the exact company,
-  year and quantity asked. If the passage is about another year, another quantity (for example
-  earnings per share, or a total amount instead of a per-share amount) or is unclear, answer
-  "je ne sais pas" and say what the report does state. Quote the exact sentence you rely on.
-- When you compare the bank with another company, always say that the bank margin is computed on
-  the net banking income and is not comparable.
-- Cite sources as (file, page) in plain text only."""
-
-PROMPTS = {"v1": None, "v2": agent.SYSTEM_PROMPT + V2_EXTRA}
+PROMPTS = {"v1": None, "v2": agent.SYSTEM_PROMPT_V2}
 
 NUMBER = re.compile(r"\d{1,3}(?:[   ]\d{3})+(?:[.,]\d+)?|\d+(?:[.,]\d+)?")
 UNKNOWN = re.compile(r"ne sais pas|aucune? (?:information|donn[ée]e|mention)|pas (?:de|d[’'])\s*(?:donn|info|chiffre)"

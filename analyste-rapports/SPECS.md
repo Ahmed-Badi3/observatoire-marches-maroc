@@ -43,6 +43,12 @@ C'est le **seul** endroit où l'on coche l'avancement.
 - [x] 5.2 Script qui pose chaque question 3 fois à l'agent et note les résultats
 - [x] 5.3 Tableau de résultats et comparaison de 2 versions (`eval/results_step5.md`)
 
+Étape 6 :
+
+- [x] 6.1 Page web en local avec Gradio (`app.py`)
+- [ ] 6.2 Mise en ligne sur Hugging Face Spaces (clé en secret, index inclus, limite de questions)
+- [ ] 6.3 README : description, captures, résultats de l'examen, limites
+
 ## Choix validés (08/12/2026)
 
 ### Périmètre

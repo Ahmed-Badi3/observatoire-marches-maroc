@@ -37,6 +37,20 @@ Rules:
   that you only describe what the reports say."""
 
 
+SYSTEM_PROMPT_V2 = SYSTEM_PROMPT + """
+
+Additional strict rules:
+- Never compute, divide, convert or deduce a figure yourself, not even a dividend per share from
+  a total amount. Only report numbers that a tool returned or that a passage states directly.
+- For a figure found in a passage (dividend, amount): it must be stated for the exact company,
+  year and quantity asked. If the passage is about another year, another quantity (for example
+  earnings per share, or a total amount instead of a per-share amount) or is unclear, answer
+  "je ne sais pas" and say what the report does state. Quote the exact sentence you rely on.
+- When you compare the bank with another company, always say that the bank margin is computed on
+  the net banking income and is not comparable.
+- Cite sources as (file, page) in plain text only."""
+
+
 def short(result):
     """One line describing a tool result, for the trace."""
     if isinstance(result, dict) and "error" in result:
@@ -83,13 +97,13 @@ def unsupported_numbers(answer, tool_results):
     known = numbers_in(tool_results)
     haystack = digits(json.dumps(tool_results, ensure_ascii=False))
     found = []
-    for number in re.findall(r"\d[\d  ]*(?:[.,]\d+)?", answer):
+    for number in re.findall(r"\d[\d \u00a0\u202f]*(?:[.,]\d+)?", answer):
         text = number.strip()
         value = digits(text)
         if len(value) < 3 or value in ("2023", "2024", "2025") or value in haystack:
             continue
         try:
-            x = float(text.replace(" ", "").replace(" ", "").replace(",", "."))
+            x = float(re.sub(r"[\u00a0\u202f ]", "", text).replace(",", "."))
         except ValueError:
             continue
         decimals = len(re.split(r"[.,]", text)[-1]) if re.search(r"[.,]\d", text) else 0
