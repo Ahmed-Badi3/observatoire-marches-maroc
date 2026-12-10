@@ -7,6 +7,7 @@ compare    : one ratio for several companies and years.
 Nothing is typed by hand here: every number comes from data/processed/figures.csv.
 """
 
+import threading
 from pathlib import Path
 
 import pandas as pd
@@ -105,6 +106,7 @@ def compare(companies, years, ratio):
 # ---------------------------------------------------------------------------
 
 _ASSISTANT = None
+_LOCK = threading.Lock()
 
 
 def search_reports(question, company=None, year=None, max_results=6):
@@ -115,8 +117,10 @@ def search_reports(question, company=None, year=None, max_results=6):
     if year is not None and year not in YEARS:
         return {"error": f"year must be one of {YEARS}"}
     if _ASSISTANT is None:
-        from rag import Assistant  # loaded once, only when the first search happens
-        _ASSISTANT = Assistant()
+        with _LOCK:  # two visitors can arrive together: the first one loads, the others wait
+            if _ASSISTANT is None:
+                from rag import Assistant  # loaded once, only when the first search happens
+                _ASSISTANT = Assistant()
     ids = _ASSISTANT.search(question, company, year, max_results)
     results = []
     for chunk_id in ids:

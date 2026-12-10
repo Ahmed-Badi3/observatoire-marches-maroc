@@ -5,7 +5,7 @@ C'est le **seul** endroit où l'on coche l'avancement.
 
 ## Avancement
 
-Étape en cours : **6. Déploiement** (étapes 1 à 5 terminées)
+Étape en cours : **aucune, les 6 étapes sont terminées**
 
 - [x] 1.0 Exercice Python : liste de dictionnaires, fonction `roe`, boucle (`exercise_roe.py`)
 - [x] 1.1 Environnement Python et structure de dossiers
@@ -46,8 +46,8 @@ C'est le **seul** endroit où l'on coche l'avancement.
 Étape 6 :
 
 - [x] 6.1 Page web en local avec Gradio (`app.py`)
-- [ ] 6.2 Mise en ligne sur Hugging Face Spaces (clé en secret, index inclus, limite de questions)
-- [ ] 6.3 README : description, captures, résultats de l'examen, limites
+- [x] 6.2 Mise en ligne sur Hugging Face Spaces (clé en secret, index inclus, limite de questions)
+- [x] 6.3 README : description, captures, résultats de l'examen, limites
 
 ## Choix validés (08/12/2026)
 
