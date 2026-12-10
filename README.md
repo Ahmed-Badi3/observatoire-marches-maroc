@@ -209,6 +209,7 @@ flowchart LR
 │   ├── raw/taux/                   # courbe_bam_brut.csv
 │   ├── raw/ipo/                    # cours quotidiens des IPO et du MASI (Bourse de Casablanca)
 │   └── processed/                  # CSV nettoyés
+├── analyste-rapports/              # module IA : questions sur les rapports annuels (agent, évaluation)
 └── docs/images/                    # captures
 ```
 
@@ -249,6 +250,20 @@ Leçons tirées :
 **Agent analyste.** Un agent IA répond en français aux questions sur la base en écrivant lui-même ses requêtes SQL (*« Lequel est le plus risqué : MASI ou MASI 20 ? »*). Il se connecte avec un **compte PostgreSQL en lecture seule** (`GRANT SELECT`) : même si l'IA tentait une suppression, la base la refuserait.
 
 ![Agent analyste](docs/images/agent_analyste.png)
+
+---
+
+## Analyste IA des rapports financiers
+
+Un second projet IA, dans [`analyste-rapports/`](analyste-rapports/) : on pose une question en français sur les rapports annuels 2023-2025 d'**Attijariwafa bank**, de **Maroc Telecom** et de **Label'Vie**, et l'IA répond avec les chiffres en **citant le fichier et la page** d'où ils viennent.
+
+Un agent dispose de quatre outils (ratios, comparaison, chiffres vérifiés, recherche dans les rapports) et choisit celui qu'il lui faut. Le modèle ne calcule jamais lui-même : le calcul est fait par des fonctions exactes, et un contrôle signale tout chiffre de la réponse absent des résultats des outils.
+
+![Analyste IA : comparaison des marges nettes](analyste-rapports/docs/capture_comparaison.png)
+
+**Évaluation.** 22 questions à réponse vérifiée, 3 essais chacune, 2 versions de la consigne : 55 puis 57 réponses justes sur 60. Un défaut connu reste non réglé (un dividende absent du rapport est parfois remplacé par un chiffre voisin), et le score est optimiste car la consigne a été ajustée sur ces mêmes questions. Détail, méthode et limites : [`analyste-rapports/README.md`](analyste-rapports/README.md).
+
+Outil d'analyse à but pédagogique, pas un conseil en investissement.
 
 ---
 
