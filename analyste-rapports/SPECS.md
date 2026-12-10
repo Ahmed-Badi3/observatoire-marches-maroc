@@ -37,6 +37,12 @@ C'est le **seul** endroit où l'on coche l'avancement.
 - [x] 4.3 Le modèle choisit ses outils (`src/agent.py`)
 - [x] 4.4 Test sur la question cible, avec les outils utilisés affichés
 
+Étape 5 :
+
+- [x] 5.1 Jeu de référence de 22 questions avec réponses vérifiées (`eval/questions.csv`)
+- [x] 5.2 Script qui pose chaque question 3 fois à l'agent et note les résultats
+- [ ] 5.3 Tableau de résultats et comparaison de 2 versions (`eval/results.md`)
+
 ## Choix validés (08/12/2026)
 
 ### Périmètre

@@ -98,8 +98,8 @@ def unsupported_numbers(answer, tool_results):
     return found
 
 
-def run_agent(question, client, verbose=True):
-    messages = [{"role": "system", "content": SYSTEM_PROMPT},
+def run_agent(question, client, verbose=True, system_prompt=None):
+    messages = [{"role": "system", "content": system_prompt or SYSTEM_PROMPT},
                 {"role": "user", "content": question}]
     calls, results = [], []
     for turn in range(1, MAX_TURNS + 1):

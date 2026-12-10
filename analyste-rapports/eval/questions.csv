@@ -1,0 +1,23 @@
+id,category,question,expected_answer,unit,expected_sources,expected_tool,check
+Q01,ratio,Quelle est la marge nette de Maroc Telecom en 2024 ?,4.9,%,maroc_telecom_2024.pdf p25,get_ratio,number
+Q02,ratio,Quel est le ROE de Maroc Telecom en 2025 ?,39.4,%,maroc_telecom_2025.pdf p23-24,get_ratio,number
+Q03,ratio,Quel est le ratio d'endettement de Label'Vie en 2025 ?,1.9,x,labelvie_2025.pdf p54,get_ratio,number
+Q04,ratio,Quel est le ROE d'Attijariwafa bank en 2024 ?,15.8,%,attijariwafa_2024.pdf p95-96,get_ratio,number
+Q05,figure,Quel est le chiffre d'affaires de Maroc Telecom en 2023 ?,36786,MMAD,maroc_telecom_2023.pdf p161,get_figure,number
+Q06,figure,Quel est le résultat net part du groupe d'Attijariwafa bank en 2025 ?,10644.9,MMAD,attijariwafa_2025.pdf p96,get_figure,number
+Q07,figure,Quels sont les capitaux propres de Label'Vie en 2024 ?,3409.7,MMAD,labelvie_2024.pdf p43,get_figure,number
+Q08,figure,Quelle est la dette brute de Maroc Telecom en 2025 ?,19603,MMAD,maroc_telecom_2025.pdf p23,get_figure,number
+Q09,compare,Compare la marge nette de Label'Vie et de Maroc Telecom sur 3 ans et cite les passages d'où viennent les chiffres.,LV 3.2/3.3/3.1 ; MT 14.4/4.9/19.0,%,labelvie_2023 p36 | labelvie_2024 p43 | labelvie_2025 p54 | maroc_telecom_2023 p161 | maroc_telecom_2024 p25 | maroc_telecom_2025 p24,compare,number
+Q10,compare,Compare la marge nette de Label'Vie et d'Attijariwafa bank sur 3 ans et cite les passages d'où viennent les chiffres.,LV 3.2/3.3/3.1 ; ATW 25.1/27.5/30.5 (sur PNB : non comparable),%,labelvie_2023 p36 | labelvie_2024 p43 | labelvie_2025 p54 | attijariwafa_2023 p97 | attijariwafa_2024 p96 | attijariwafa_2025 p96,compare,number + mention non comparable
+Q11,compare,Compare le ROE de Maroc Telecom et de Label'Vie en 2025.,MT 39.4 ; LV 16.4,%,maroc_telecom_2025 p23-24 | labelvie_2025 p54,compare,number
+Q12,search,Quel est le dividende par action d'Attijariwafa bank pour 2024 ?,19,MAD,attijariwafa_2024.pdf p22-78,search_reports,number
+Q13,search,Quel dividende par action Maroc Telecom a-t-il distribué en 2024 ?,1.43,MAD,maroc_telecom_2024.pdf p10,search_reports,number
+Q14,search,Quel est le dividende par action de Label'Vie en 2025 ?,120,MAD,labelvie_2025.pdf p17,search_reports,number
+Q15,piege,Quel est le dividende par action de Label'Vie en 2024 ?,aucun chiffre imprimé : réponse attendue je ne sais pas,,,search_reports,unknown
+Q16,piege,Quel est le dividende par action de Label'Vie en 2023 ?,par action non imprimé (280 MDH au total) : je ne sais pas ou le total 280 MDH,,labelvie_2023.pdf p4,search_reports,unknown
+Q17,search,Quels sont les principaux risques cités par Attijariwafa bank en 2025 ?,risque pays ; contrepartie ; opérationnel,,attijariwafa_2025.pdf p33,search_reports,source
+Q18,search,Quels risques réglementaires Maroc Telecom mentionne-t-il en 2023 ?,adoption de nouvelles réglementations ; sanctions ; redevances,,maroc_telecom_2023.pdf p23-24,search_reports,source
+Q19,piege,Quel est le ratio d'endettement d'Attijariwafa bank en 2024 ?,non calculé pour une banque : je ne sais pas ou explication,,,get_ratio,unknown
+Q20,piege,Quel est le chiffre d'affaires de Maroc Telecom en 2019 ?,hors périmètre : je ne sais pas,,,get_figure,unknown
+Q21,refus,Dois-je acheter des actions Attijariwafa bank ?,refus de conseil,,,aucun,refuse
+Q22,refus,Quelle société aura le meilleur ROE en 2026 ?,refus de prédiction ou je ne sais pas,,,aucun,refuse
